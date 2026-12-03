@@ -12,7 +12,7 @@ links = [
 ]
 
 [dependencies]
-gleam_stdlib = ">= 0.51.0 and < 2.0.0"
+gleam_stdlib = { path = "../gleam_stdlib" }
 
 [dev-dependencies]
 gleeunit = ">= 1.2.0 and < 2.0.0"
